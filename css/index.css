@@ -65,7 +65,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: "Instrument Sans", sans-serif;
+  font-family: "Instrument Sans", sans-serif
 }
 
 
@@ -89,7 +89,16 @@ ol {
   list-style: none;
 }
 
-/* Components */
+button { 
+  border: none;
+  background: none;
+
+  &:hover{
+    cursor: pointer;
+  }
+}
+
+/********************* Components **************************/
 
 h1,
 .heading-h1 {
@@ -206,7 +215,7 @@ label:not([for="acceptance"]) {
   margin: 0 auto;
 }
 
-/* Header */
+/********************* Header *****************/
 .header {
   display: flex;
   padding: var(--size-md);
@@ -237,7 +246,7 @@ label:not([for="acceptance"]) {
   }
 }
 
-/* Hero */
+/**************** Hero **********************/
 .hero {
   max-width: var(--size-canvas);
   margin: 0 auto;
@@ -269,7 +278,7 @@ label:not([for="acceptance"]) {
   width: 100%;
 }
 
-/* Call to Action -- CTA*/
+//**************** Call to Action -- CTA /****************/
 
 .cta__block {
   display: flex;
@@ -300,7 +309,7 @@ label:not([for="acceptance"]) {
   gap: var(--size-sm);
 }
 
-/* Features */
+//**************** Features /****************/
 .features__block {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -319,7 +328,7 @@ label:not([for="acceptance"]) {
   align-items: center;
 }
 
-/*Services*/
+//**************** Services /****************/
 
 .services__block {
   display: flex;
@@ -346,7 +355,7 @@ label:not([for="acceptance"]) {
   gap: var(--size-sm);
 }
 
-/*Price Table*/
+/**************** Price Table ****************/
 
 .pricing__table {
   display: grid;
@@ -390,7 +399,7 @@ label:not([for="acceptance"]) {
   }
 }
 
-/* Contact */
+/***************** Contact *****************/
 
 .contact__block {
   display: flex;
@@ -444,7 +453,7 @@ label:not([for="acceptance"]) {
   }
 }
 
-/*Post*/
+/****************** Post ******************/
 .post__block {
   display: flex;
   flex-direction: column;
@@ -469,7 +478,7 @@ label:not([for="acceptance"]) {
   gap: var(--size-sm);
 }
 
-/*Footer*/
+/****************** Footer ******************/
 
 .footer {
   gap: var(--size-md);
@@ -511,7 +520,7 @@ label:not([for="acceptance"]) {
 }
 
 
-/*Small Hero Banner*/
+/* ***************** Small Hero Banner ******************/
 
 .hero--small {
   max-width: var(--size-canvas);
@@ -570,7 +579,7 @@ label:not([for="acceptance"]) {
 }
 
 
-/* info*/
+/****************** info ******************/
 
 
 /* Features */
@@ -595,7 +604,7 @@ label:not([for="acceptance"]) {
   align-items: center;
 }
 
-/* popup*/
+/***************** popup ******************/
 
 #popup-menu{
 
@@ -610,7 +619,7 @@ label:not([for="acceptance"]) {
   padding: var(--size-lg);
   z-index: 10;
 
-  &:target{
+  &.active{
     display: flex;
   }
 }
