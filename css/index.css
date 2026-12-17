@@ -278,7 +278,7 @@ label:not([for="acceptance"]) {
   width: 100%;
 }
 
-//**************** Call to Action -- CTA /****************/
+/**************** Call to Action -- CTA /****************/
 
 .cta__block {
   display: flex;
@@ -328,7 +328,7 @@ label:not([for="acceptance"]) {
   align-items: center;
 }
 
-//**************** Services /****************/
+/**************** Services /****************/
 
 .services__block {
   display: flex;
